@@ -68,7 +68,7 @@ git config core.ignorecase false
 图解Git 了解Git的一些特性：http://marklodato.github.com/visual-git-guide/index-zh-cn.html  
 [推荐]一堆实用技巧，让你爱上命令行： http://blog.jobbole.com/25808/  
 
-##不想每次输入密码，用`ssh-key`  
+##不想每次输入密码，用ssh-key
 
 [Github的教程](https://help.github.com/articles/generating-ssh-keys)，比较简单，对于linux通用。
 
